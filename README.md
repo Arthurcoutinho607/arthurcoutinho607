@@ -1,16 +1,36 @@
-## Hi there 👋
+# Arthur Coutinho
 
-<!--
-**Arthurcoutinho607/arthurcoutinho607** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Brazilian student interested in software engineering,
+backend development and artificial intelligence.
 
-Here are some ideas to get you started:
+I enjoy building software that solves real-world problems
+and understanding the fundamentals behind the tools I use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+- Based in Brazil
+- Former student at New Mexico Military Institute (NMMI)
+- Currently focused on Python, SQL and backend development
+- Interested in Machine Learning and Data Science
+
+## Technologies
+
+![Skills](https://skillicons.dev/icons?i=python,flask,sqlite,html,css,git,github,vscode&theme=dark)
+
+## Projects
+
+### PaperSmart
+
+A web application that automates school supply quotations
+for stationery stores, matching requested items with
+available products and calculating estimated costs.
+
+**Stack:** Python, Flask, SQLite, HTML, CSS
+
+**Status:** In development
+
+## Currently Learning
+
+- Data Structures and Algorithms
+- Database Design
+- Backend Architecture
